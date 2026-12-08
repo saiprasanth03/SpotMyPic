@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src/preload",
+    "outDir": "dist/preload",
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["src/preload/**/*.cts", "src/preload/**/*.ts"]
+}

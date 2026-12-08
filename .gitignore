@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds & caches
+dist/
+dist-renderer/
+build/
+release/
+.vite/
+*.tsbuildinfo
+.eslintcache
+*.exe
+*.dmg
+*.AppImage
+*.blockmap
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local dev adapters, databases & logs
+.local-storage/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+logs/
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

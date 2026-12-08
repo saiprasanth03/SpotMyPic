@@ -1,0 +1,53 @@
+{
+  "name": "@spotmypic/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "seed:admin": "tsx src/scripts/seed-admin.ts",
+    "db:indexes": "tsx src/scripts/ensure-indexes.ts",
+    "db:dev": "tsx src/scripts/start-dev-db.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1186.0",
+    "@aws-sdk/client-sqs": "^3.1186.0",
+    "@aws-sdk/s3-request-presigner": "^3.1186.0",
+    "@spotmypic/configuration": "*",
+    "@spotmypic/permissions": "*",
+    "@spotmypic/shared-types": "*",
+    "@spotmypic/validation": "*",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.10.1",
+    "pdfkit": "^0.21.0",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.8",
+    "@types/pdfkit": "^0.17.7",
+    "@types/pngjs": "^6.0.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/supertest": "^6.0.2",
+    "jsqr": "^1.4.0",
+    "mongodb-memory-server": "^10.1.4",
+    "pngjs": "^5.0.0",
+    "supertest": "^7.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

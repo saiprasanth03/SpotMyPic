@@ -1,0 +1,35 @@
+{
+  "name": "spotmypic-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-Tenant AI-Powered Real-Time Event Media Distribution SaaS Platform",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev --workspace=@spotmypic/api\" \"npm run dev --workspace=@spotmypic/web\"",
+    "build": "npm run build -w @spotmypic/shared-types && npm run build -w @spotmypic/permissions -w @spotmypic/configuration -w @spotmypic/validation -w @spotmypic/ui && npm run build -w @spotmypic/sdk && npm run build -w @spotmypic/api -w @spotmypic/web -w @spotmypic/desktop",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed:admin": "npm run seed:admin --workspace=@spotmypic/api",
+    "db:indexes": "npm run db:indexes --workspace=@spotmypic/api",
+    "db:dev": "npm run db:dev --workspace=@spotmypic/api"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.13.4",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.20.0",
+    "playwright": "^1.65.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.1",
+    "vitest": "^3.0.6"
+  }
+}

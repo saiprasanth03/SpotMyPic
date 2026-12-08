@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@source "../../../packages/ui/src";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --brand-primary: #0F172A;
+  --brand-secondary: #1E293B;
+  --brand-accent: #D97706;
+}

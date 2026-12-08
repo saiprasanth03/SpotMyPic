@@ -1,0 +1,30 @@
+{
+  "appTitle": "LuminaSync Auto Sync",
+  "protectionLocked": "Original File Protection: Read-Only Mode Locked",
+  "nav": {
+    "dashboard": "Dashboard",
+    "folders": "Source Folders",
+    "queue": "Upload Queue",
+    "history": "History",
+    "settings": "Settings",
+    "diagnostics": "Diagnostics"
+  },
+  "pairing": {
+    "title": "Pair Studio Desktop Device",
+    "subtitle": "Sign in with your studio team account to authorize read-only auto-sync.",
+    "email": "Work Email",
+    "password": "Password",
+    "deviceName": "Device Display Name",
+    "chooseStudio": "Select Studio",
+    "pairBtn": "Authenticate & Pair Device",
+    "securityBadge": "OS Credential Vault Protection (Zero Plaintext Tokens)"
+  },
+  "actions": {
+    "pauseSync": "Pause Sync",
+    "resumeSync": "Resume Sync",
+    "logout": "Disconnect Device",
+    "addFolder": "Add Source Folder",
+    "stopMonitoring": "Stop Monitoring Only",
+    "refresh": "Refresh"
+  }
+}
